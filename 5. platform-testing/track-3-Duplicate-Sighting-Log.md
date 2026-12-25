@@ -33,13 +33,6 @@ To prevent board clutter, redundant moderation queues, and fragmented sighting h
 ---
 
 
-
-
-
-🏁 Data Governance Verdict
-
-PASSED — The comment thread architecture cleanly channels multi-user sighting updates into a single source of truth per cat. Neighbors can contribute real-time movement logs with zero registration friction and zero moderation bottleneck while preserving a clean, scannable mobile layout.
-
 ## 📁 Appendix: Technical Evidence (Visual Assets)
 
 ### 📸 Appendix Item A: Desktop Standalone Post & Moderation Queue Baseline (3 Screenshots)
@@ -77,53 +70,3 @@ PASSED — The comment thread architecture cleanly channels multi-user sighting 
 ![TPB](./images/track-3-6-mobile-comment-published.png)
 
 </details>
-
-
-
-
-
-
-
-
-
-
-
-## 📁 Appendix: Technical Evidence (Visual Assets)
-
-### 📸 Appendix Item A: Desktop Standalone Post & Moderation Queue Baseline (3 Screenshots)
-<details>
-<summary>🔍 Click to expand: Desktop Incognito & Admin Approval Verification Log</summary>
-
-1. **Desktop Guest Prompt:** Unauthenticated Incognito session displaying guest alias assignment (**'Almanac Writer'**) without a login wall
-
-![TPA](./images/track-3-1-desktop-guest-prompt.png)
-
-2. **Desktop Post Moderation Hold:** New standalone guest post automatically held under **Awaiting approval** status
-
-![TPA](./images/track-3-2-desktop-awaiting-approval.png)
-
-3. **Administrative Queue Controls:** Host view displaying **Reject** and **Approve** moderation controls for standalone posts
-
-![TPA](./images/track-3-3-desktop-admin-approve.png)
-
-</details>
-
-### 📱 Appendix Item B: Mobile Guest Comment & Timeline Consolidation (3 Screenshots)
-<details>
-<summary>🔍 Click to expand: iOS Safari Private Browsing & Live Comment Verification Log</summary>
-
-1. **Mobile Private Session:** iOS Safari **Private** tab viewing the `Spotted This Week` column in an unauthenticated state
-
-![TPB](./images/track-3-4-mobile-private-tab.png)
-
-2. **Mobile Comment Interface:** `Post comment` drawer (`Add a comment...`) open on `padlet.com — Private` with zero registration friction
-
-![TPB](./images/track-3-5-mobile-comment-input.png)
-
-3. **Chronological Timeline Consolidation:** Follow-up sighting comment (`"Meow"`) published immediately under alias **'Courageous Dolphin'** (`1` comment)
-
-![TPB](./images/track-3-6-mobile-comment-published.png)
-
-</details>
-
-
